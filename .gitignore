@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ===== Project-specific =====
+# Model weights (>100 MB, lưu trên Google Drive)
+models/*.keras
+models/*.h5
+models/*.pth
+*.zip
+
+# Dataset (lưu trên Google Drive / tải từ Hugging Face)
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
