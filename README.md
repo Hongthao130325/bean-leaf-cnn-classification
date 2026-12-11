@@ -9,10 +9,10 @@ Xây dựng và so sánh **4 kiến trúc CNN** theo 2 hướng — **tự cài 
 
 | Thành viên | Kiến trúc CNN | Key chuẩn | Mảng phụ trách chính |
 |---|---|---|---|
-| Người 1 | **VGG19-BN** | `vgg19` | EDA, thiết lập Git/Drive, ghép Notebook tổng |
-| Người 2 | **ResNet50** | `resnet50` | Pipeline tiền xử lý & hàm train chung, review PR |
-| Người 3 | **MobileNetV2** | `mobilenetv2` | Đánh giá 8 chỉ số, 3 bảng so sánh & 5 biểu đồ |
-| Người 4 | **DenseNet121** | `densenet121` | Grad-CAM (logits), Phân tích lỗi & Cell Demo |
+| Trần Hồng Thảo | **VGG19-BN** | `vgg19` | EDA, thiết lập Git/Drive, ghép Notebook tổng          |
+| Phạm Phú Thạnh | **ResNet50** | `resnet50` | Pipeline tiền xử lý & hàm train chung, review PR   |
+| Người 3        | **MobileNetV2** | `mobilenetv2` | Đánh giá 8 chỉ số, 3 bảng so sánh & 5 biểu đồ|
+| Người 4        | **DenseNet121** | `densenet121` | Grad-CAM (logits), Phân tích lỗi & Cell Demo |
 
 ## 2. Bộ dữ liệu
 - **iBean** (*AI-Lab-Makerere / NaCRRI*, 1.295 ảnh chụp thực địa, 3 lớp: `angular_leaf_spot`, `bean_rust`, `healthy`):
