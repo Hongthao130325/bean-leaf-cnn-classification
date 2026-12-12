@@ -33,4 +33,4 @@ bean-leaf-cnn-classification/
 ## 4. Quy ước lưu trữ
 - **GitHub (repo này):** toàn bộ `.ipynb`, `history/*.csv`, `history/*.json`, `outputs/*.csv`, `outputs/*.png`, `README.md`, `.gitignore`.
 - **Google Drive (`HocMayVaUngDung_Final/`):** `datasets/` và 14 file trọng số `models/*.keras` *(không push lên GitHub vì vượt giới hạn 100 MB)*.
-  - Link Google Drive chung: `[Cập nhật link Drive tại đây]`
+  - Link Google Drive chung: https://drive.google.com/drive/folders/1XvYyUNJ5NYUSlLpX4TBuARHANOIyPHTd
