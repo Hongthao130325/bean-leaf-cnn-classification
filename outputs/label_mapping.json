@@ -1,0 +1,29 @@
+{
+  "class_names": [
+    "angular_leaf_spot",
+    "bean_rust",
+    "healthy"
+  ],
+  "idx_to_class": {
+    "0": "angular_leaf_spot",
+    "1": "bean_rust",
+    "2": "healthy"
+  },
+  "class_to_idx": {
+    "angular_leaf_spot": 0,
+    "bean_rust": 1,
+    "healthy": 2
+  },
+  "class_labels_vi": {
+    "angular_leaf_spot": "Bệnh đốm góc lá (Angular Leaf Spot)",
+    "bean_rust": "Bệnh gỉ sắt (Bean Rust)",
+    "healthy": "Lá khỏe mạnh (Healthy)"
+  },
+  "num_classes": 3,
+  "img_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "seed": 42
+}
