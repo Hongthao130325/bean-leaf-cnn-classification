@@ -1,0 +1,11 @@
+{
+  "model": "resnet50",
+  "mode": "pretrained",
+  "stage1_time_sec": 423.11,
+  "stage2_time_sec": 316.76,
+  "total_time_sec": 739.87,
+  "best_epoch_stage1": 20,
+  "best_val_loss_stage1": 0.0815,
+  "best_epoch_stage2": 15,
+  "best_val_loss_stage2": 0.0179
+}

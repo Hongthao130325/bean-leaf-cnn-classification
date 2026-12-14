@@ -1,0 +1,11 @@
+{
+  "model": "resnet50",
+  "mode": "noaug",
+  "stage1_time_sec": 96.82,
+  "stage2_time_sec": 76.85,
+  "total_time_sec": 173.67,
+  "best_epoch_stage1": 12,
+  "best_val_loss_stage1": 0.0908,
+  "best_epoch_stage2": 3,
+  "best_val_loss_stage2": 0.0765
+}
