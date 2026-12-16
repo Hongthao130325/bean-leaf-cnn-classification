@@ -1,0 +1,2050 @@
+[
+  {
+    "index": 0,
+    "filename": "angular_leaf_spot_0000.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0000.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9489,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9489,
+      "bean_rust": 0.0406,
+      "healthy": 0.0104
+    }
+  },
+  {
+    "index": 1,
+    "filename": "angular_leaf_spot_0001.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0001.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9837,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9837,
+      "bean_rust": 0.0058,
+      "healthy": 0.0106
+    }
+  },
+  {
+    "index": 2,
+    "filename": "angular_leaf_spot_0002.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0002.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9587,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9587,
+      "bean_rust": 0.037,
+      "healthy": 0.0043
+    }
+  },
+  {
+    "index": 3,
+    "filename": "angular_leaf_spot_0003.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0003.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9931,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9931,
+      "bean_rust": 0.0037,
+      "healthy": 0.0032
+    }
+  },
+  {
+    "index": 4,
+    "filename": "angular_leaf_spot_0004.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0004.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.953,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.953,
+      "bean_rust": 0.0406,
+      "healthy": 0.0064
+    }
+  },
+  {
+    "index": 5,
+    "filename": "angular_leaf_spot_0005.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0005.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9744,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9744,
+      "bean_rust": 0.0234,
+      "healthy": 0.0021
+    }
+  },
+  {
+    "index": 6,
+    "filename": "angular_leaf_spot_0006.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0006.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7122,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.7122,
+      "bean_rust": 0.2851,
+      "healthy": 0.0026
+    }
+  },
+  {
+    "index": 7,
+    "filename": "angular_leaf_spot_0007.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0007.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9774,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9774,
+      "bean_rust": 0.0186,
+      "healthy": 0.004
+    }
+  },
+  {
+    "index": 8,
+    "filename": "angular_leaf_spot_0008.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0008.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9857,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9857,
+      "bean_rust": 0.0106,
+      "healthy": 0.0037
+    }
+  },
+  {
+    "index": 9,
+    "filename": "angular_leaf_spot_0009.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0009.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9917,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9917,
+      "bean_rust": 0.0042,
+      "healthy": 0.0042
+    }
+  },
+  {
+    "index": 10,
+    "filename": "angular_leaf_spot_0010.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0010.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.975,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.975,
+      "bean_rust": 0.0195,
+      "healthy": 0.0055
+    }
+  },
+  {
+    "index": 11,
+    "filename": "angular_leaf_spot_0011.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0011.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9733,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9733,
+      "bean_rust": 0.0249,
+      "healthy": 0.0018
+    }
+  },
+  {
+    "index": 12,
+    "filename": "angular_leaf_spot_0012.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0012.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9197,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9197,
+      "bean_rust": 0.0714,
+      "healthy": 0.0089
+    }
+  },
+  {
+    "index": 13,
+    "filename": "angular_leaf_spot_0013.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0013.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9642,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9642,
+      "bean_rust": 0.0254,
+      "healthy": 0.0104
+    }
+  },
+  {
+    "index": 14,
+    "filename": "angular_leaf_spot_0014.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0014.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9596,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9596,
+      "bean_rust": 0.0378,
+      "healthy": 0.0026
+    }
+  },
+  {
+    "index": 15,
+    "filename": "angular_leaf_spot_0015.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0015.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9917,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9917,
+      "bean_rust": 0.0028,
+      "healthy": 0.0055
+    }
+  },
+  {
+    "index": 16,
+    "filename": "angular_leaf_spot_0016.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0016.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9733,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9733,
+      "bean_rust": 0.0214,
+      "healthy": 0.0052
+    }
+  },
+  {
+    "index": 17,
+    "filename": "angular_leaf_spot_0017.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0017.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.6882,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.6882,
+      "bean_rust": 0.3016,
+      "healthy": 0.0101
+    }
+  },
+  {
+    "index": 18,
+    "filename": "angular_leaf_spot_0018.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0018.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9681,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9681,
+      "bean_rust": 0.0231,
+      "healthy": 0.0088
+    }
+  },
+  {
+    "index": 19,
+    "filename": "angular_leaf_spot_0019.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0019.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9754,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9754,
+      "bean_rust": 0.0215,
+      "healthy": 0.0031
+    }
+  },
+  {
+    "index": 20,
+    "filename": "angular_leaf_spot_0020.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0020.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9013,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9013,
+      "bean_rust": 0.0788,
+      "healthy": 0.0199
+    }
+  },
+  {
+    "index": 21,
+    "filename": "angular_leaf_spot_0021.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0021.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9872,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9872,
+      "bean_rust": 0.0073,
+      "healthy": 0.0055
+    }
+  },
+  {
+    "index": 22,
+    "filename": "angular_leaf_spot_0022.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0022.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9876,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9876,
+      "bean_rust": 0.0049,
+      "healthy": 0.0075
+    }
+  },
+  {
+    "index": 23,
+    "filename": "angular_leaf_spot_0023.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0023.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9879,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9879,
+      "bean_rust": 0.0039,
+      "healthy": 0.0082
+    }
+  },
+  {
+    "index": 24,
+    "filename": "angular_leaf_spot_0024.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0024.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9899,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9899,
+      "bean_rust": 0.0049,
+      "healthy": 0.0051
+    }
+  },
+  {
+    "index": 25,
+    "filename": "angular_leaf_spot_0025.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0025.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9881,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9881,
+      "bean_rust": 0.0061,
+      "healthy": 0.0059
+    }
+  },
+  {
+    "index": 26,
+    "filename": "angular_leaf_spot_0026.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0026.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9698,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9698,
+      "bean_rust": 0.0236,
+      "healthy": 0.0066
+    }
+  },
+  {
+    "index": 27,
+    "filename": "angular_leaf_spot_0027.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0027.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7689,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.7689,
+      "bean_rust": 0.1296,
+      "healthy": 0.1015
+    }
+  },
+  {
+    "index": 28,
+    "filename": "angular_leaf_spot_0028.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0028.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9207,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9207,
+      "bean_rust": 0.0698,
+      "healthy": 0.0095
+    }
+  },
+  {
+    "index": 29,
+    "filename": "angular_leaf_spot_0029.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0029.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9484,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9484,
+      "bean_rust": 0.0477,
+      "healthy": 0.0039
+    }
+  },
+  {
+    "index": 30,
+    "filename": "angular_leaf_spot_0030.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0030.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7672,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.7672,
+      "bean_rust": 0.2279,
+      "healthy": 0.0049
+    }
+  },
+  {
+    "index": 31,
+    "filename": "angular_leaf_spot_0031.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0031.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9896,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9896,
+      "bean_rust": 0.0064,
+      "healthy": 0.004
+    }
+  },
+  {
+    "index": 32,
+    "filename": "angular_leaf_spot_0032.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0032.jpg",
+    "true_idx": 0,
+    "pred_idx": 1,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "bean_rust",
+    "confidence": 0.5414,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.4541,
+      "bean_rust": 0.5414,
+      "healthy": 0.0045
+    }
+  },
+  {
+    "index": 33,
+    "filename": "angular_leaf_spot_0033.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0033.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7342,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.7342,
+      "bean_rust": 0.2354,
+      "healthy": 0.0305
+    }
+  },
+  {
+    "index": 34,
+    "filename": "angular_leaf_spot_0034.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0034.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9421,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9421,
+      "bean_rust": 0.0426,
+      "healthy": 0.0153
+    }
+  },
+  {
+    "index": 35,
+    "filename": "angular_leaf_spot_0035.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0035.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9373,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9373,
+      "bean_rust": 0.0479,
+      "healthy": 0.0148
+    }
+  },
+  {
+    "index": 36,
+    "filename": "angular_leaf_spot_0036.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0036.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9719,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9719,
+      "bean_rust": 0.0244,
+      "healthy": 0.0037
+    }
+  },
+  {
+    "index": 37,
+    "filename": "angular_leaf_spot_0037.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0037.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7974,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.7974,
+      "bean_rust": 0.2006,
+      "healthy": 0.002
+    }
+  },
+  {
+    "index": 38,
+    "filename": "angular_leaf_spot_0038.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0038.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9091,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9091,
+      "bean_rust": 0.0511,
+      "healthy": 0.0398
+    }
+  },
+  {
+    "index": 39,
+    "filename": "angular_leaf_spot_0039.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0039.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9691,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9691,
+      "bean_rust": 0.0266,
+      "healthy": 0.0043
+    }
+  },
+  {
+    "index": 40,
+    "filename": "angular_leaf_spot_0040.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0040.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9723,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9723,
+      "bean_rust": 0.0221,
+      "healthy": 0.0056
+    }
+  },
+  {
+    "index": 41,
+    "filename": "angular_leaf_spot_0041.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0041.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.9738,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.9738,
+      "bean_rust": 0.0217,
+      "healthy": 0.0045
+    }
+  },
+  {
+    "index": 42,
+    "filename": "angular_leaf_spot_0042.jpg",
+    "path": "/content/ibean_data/test/angular_leaf_spot/angular_leaf_spot_0042.jpg",
+    "true_idx": 0,
+    "pred_idx": 0,
+    "true_label": "angular_leaf_spot",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.8859,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.8859,
+      "bean_rust": 0.1065,
+      "healthy": 0.0076
+    }
+  },
+  {
+    "index": 43,
+    "filename": "bean_rust_0043.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0043.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.6716,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0846,
+      "bean_rust": 0.6716,
+      "healthy": 0.2438
+    }
+  },
+  {
+    "index": 44,
+    "filename": "bean_rust_0044.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0044.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9259,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0596,
+      "bean_rust": 0.9259,
+      "healthy": 0.0145
+    }
+  },
+  {
+    "index": 45,
+    "filename": "bean_rust_0045.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0045.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9552,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0414,
+      "bean_rust": 0.9552,
+      "healthy": 0.0034
+    }
+  },
+  {
+    "index": 46,
+    "filename": "bean_rust_0046.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0046.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9035,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0407,
+      "bean_rust": 0.9035,
+      "healthy": 0.0558
+    }
+  },
+  {
+    "index": 47,
+    "filename": "bean_rust_0047.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0047.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.7885,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.2093,
+      "bean_rust": 0.7885,
+      "healthy": 0.0021
+    }
+  },
+  {
+    "index": 48,
+    "filename": "bean_rust_0048.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0048.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.5109,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.4534,
+      "bean_rust": 0.5109,
+      "healthy": 0.0357
+    }
+  },
+  {
+    "index": 49,
+    "filename": "bean_rust_0049.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0049.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8426,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1496,
+      "bean_rust": 0.8426,
+      "healthy": 0.0078
+    }
+  },
+  {
+    "index": 50,
+    "filename": "bean_rust_0050.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0050.jpg",
+    "true_idx": 1,
+    "pred_idx": 0,
+    "true_label": "bean_rust",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.8311,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.8311,
+      "bean_rust": 0.163,
+      "healthy": 0.0058
+    }
+  },
+  {
+    "index": 51,
+    "filename": "bean_rust_0051.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0051.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9009,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0679,
+      "bean_rust": 0.9009,
+      "healthy": 0.0312
+    }
+  },
+  {
+    "index": 52,
+    "filename": "bean_rust_0052.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0052.jpg",
+    "true_idx": 1,
+    "pred_idx": 0,
+    "true_label": "bean_rust",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.6978,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.6978,
+      "bean_rust": 0.3002,
+      "healthy": 0.002
+    }
+  },
+  {
+    "index": 53,
+    "filename": "bean_rust_0053.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0053.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9479,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0505,
+      "bean_rust": 0.9479,
+      "healthy": 0.0016
+    }
+  },
+  {
+    "index": 54,
+    "filename": "bean_rust_0054.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0054.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9751,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0183,
+      "bean_rust": 0.9751,
+      "healthy": 0.0066
+    }
+  },
+  {
+    "index": 55,
+    "filename": "bean_rust_0055.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0055.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.6354,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.3307,
+      "bean_rust": 0.6354,
+      "healthy": 0.0339
+    }
+  },
+  {
+    "index": 56,
+    "filename": "bean_rust_0056.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0056.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9987,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0007,
+      "bean_rust": 0.9987,
+      "healthy": 0.0006
+    }
+  },
+  {
+    "index": 57,
+    "filename": "bean_rust_0057.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0057.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.7218,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.049,
+      "bean_rust": 0.7218,
+      "healthy": 0.2292
+    }
+  },
+  {
+    "index": 58,
+    "filename": "bean_rust_0058.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0058.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8413,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1267,
+      "bean_rust": 0.8413,
+      "healthy": 0.032
+    }
+  },
+  {
+    "index": 59,
+    "filename": "bean_rust_0059.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0059.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9335,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0661,
+      "bean_rust": 0.9335,
+      "healthy": 0.0003
+    }
+  },
+  {
+    "index": 60,
+    "filename": "bean_rust_0060.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0060.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9019,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0171,
+      "bean_rust": 0.9019,
+      "healthy": 0.081
+    }
+  },
+  {
+    "index": 61,
+    "filename": "bean_rust_0061.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0061.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9215,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0777,
+      "bean_rust": 0.9215,
+      "healthy": 0.0009
+    }
+  },
+  {
+    "index": 62,
+    "filename": "bean_rust_0062.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0062.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.6062,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.3907,
+      "bean_rust": 0.6062,
+      "healthy": 0.0032
+    }
+  },
+  {
+    "index": 63,
+    "filename": "bean_rust_0063.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0063.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9985,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0007,
+      "bean_rust": 0.9985,
+      "healthy": 0.0009
+    }
+  },
+  {
+    "index": 64,
+    "filename": "bean_rust_0064.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0064.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.7777,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1979,
+      "bean_rust": 0.7777,
+      "healthy": 0.0245
+    }
+  },
+  {
+    "index": 65,
+    "filename": "bean_rust_0065.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0065.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9934,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0048,
+      "bean_rust": 0.9934,
+      "healthy": 0.0018
+    }
+  },
+  {
+    "index": 66,
+    "filename": "bean_rust_0066.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0066.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9509,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0432,
+      "bean_rust": 0.9509,
+      "healthy": 0.0059
+    }
+  },
+  {
+    "index": 67,
+    "filename": "bean_rust_0067.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0067.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8735,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1175,
+      "bean_rust": 0.8735,
+      "healthy": 0.0091
+    }
+  },
+  {
+    "index": 68,
+    "filename": "bean_rust_0068.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0068.jpg",
+    "true_idx": 1,
+    "pred_idx": 0,
+    "true_label": "bean_rust",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.4989,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.4989,
+      "bean_rust": 0.4987,
+      "healthy": 0.0024
+    }
+  },
+  {
+    "index": 69,
+    "filename": "bean_rust_0069.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0069.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.6547,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.3433,
+      "bean_rust": 0.6547,
+      "healthy": 0.002
+    }
+  },
+  {
+    "index": 70,
+    "filename": "bean_rust_0070.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0070.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8084,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1723,
+      "bean_rust": 0.8084,
+      "healthy": 0.0193
+    }
+  },
+  {
+    "index": 71,
+    "filename": "bean_rust_0071.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0071.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9312,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0344,
+      "bean_rust": 0.9312,
+      "healthy": 0.0344
+    }
+  },
+  {
+    "index": 72,
+    "filename": "bean_rust_0072.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0072.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9805,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0075,
+      "bean_rust": 0.9805,
+      "healthy": 0.012
+    }
+  },
+  {
+    "index": 73,
+    "filename": "bean_rust_0073.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0073.jpg",
+    "true_idx": 1,
+    "pred_idx": 0,
+    "true_label": "bean_rust",
+    "pred_label": "angular_leaf_spot",
+    "confidence": 0.7213,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.7213,
+      "bean_rust": 0.2748,
+      "healthy": 0.0039
+    }
+  },
+  {
+    "index": 74,
+    "filename": "bean_rust_0074.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0074.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.4748,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.2556,
+      "bean_rust": 0.4748,
+      "healthy": 0.2696
+    }
+  },
+  {
+    "index": 75,
+    "filename": "bean_rust_0075.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0075.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9428,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0365,
+      "bean_rust": 0.9428,
+      "healthy": 0.0207
+    }
+  },
+  {
+    "index": 76,
+    "filename": "bean_rust_0076.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0076.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8514,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1307,
+      "bean_rust": 0.8514,
+      "healthy": 0.0179
+    }
+  },
+  {
+    "index": 77,
+    "filename": "bean_rust_0077.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0077.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9943,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0046,
+      "bean_rust": 0.9943,
+      "healthy": 0.0011
+    }
+  },
+  {
+    "index": 78,
+    "filename": "bean_rust_0078.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0078.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9995,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0003,
+      "bean_rust": 0.9995,
+      "healthy": 0.0002
+    }
+  },
+  {
+    "index": 79,
+    "filename": "bean_rust_0079.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0079.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9489,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0098,
+      "bean_rust": 0.9489,
+      "healthy": 0.0413
+    }
+  },
+  {
+    "index": 80,
+    "filename": "bean_rust_0080.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0080.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9571,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0091,
+      "bean_rust": 0.9571,
+      "healthy": 0.0338
+    }
+  },
+  {
+    "index": 81,
+    "filename": "bean_rust_0081.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0081.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9536,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0401,
+      "bean_rust": 0.9536,
+      "healthy": 0.0063
+    }
+  },
+  {
+    "index": 82,
+    "filename": "bean_rust_0082.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0082.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.993,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0027,
+      "bean_rust": 0.993,
+      "healthy": 0.0043
+    }
+  },
+  {
+    "index": 83,
+    "filename": "bean_rust_0083.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0083.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.9468,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0189,
+      "bean_rust": 0.9468,
+      "healthy": 0.0343
+    }
+  },
+  {
+    "index": 84,
+    "filename": "bean_rust_0084.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0084.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.8765,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1144,
+      "bean_rust": 0.8765,
+      "healthy": 0.0092
+    }
+  },
+  {
+    "index": 85,
+    "filename": "bean_rust_0085.jpg",
+    "path": "/content/ibean_data/test/bean_rust/bean_rust_0085.jpg",
+    "true_idx": 1,
+    "pred_idx": 1,
+    "true_label": "bean_rust",
+    "pred_label": "bean_rust",
+    "confidence": 0.4947,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.4568,
+      "bean_rust": 0.4947,
+      "healthy": 0.0485
+    }
+  },
+  {
+    "index": 86,
+    "filename": "healthy_0086.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0086.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9314,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0078,
+      "bean_rust": 0.0608,
+      "healthy": 0.9314
+    }
+  },
+  {
+    "index": 87,
+    "filename": "healthy_0087.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0087.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9814,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0037,
+      "bean_rust": 0.0149,
+      "healthy": 0.9814
+    }
+  },
+  {
+    "index": 88,
+    "filename": "healthy_0088.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0088.jpg",
+    "true_idx": 2,
+    "pred_idx": 1,
+    "true_label": "healthy",
+    "pred_label": "bean_rust",
+    "confidence": 0.7321,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.013,
+      "bean_rust": 0.7321,
+      "healthy": 0.2548
+    }
+  },
+  {
+    "index": 89,
+    "filename": "healthy_0089.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0089.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9859,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0068,
+      "bean_rust": 0.0073,
+      "healthy": 0.9859
+    }
+  },
+  {
+    "index": 90,
+    "filename": "healthy_0090.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0090.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.8768,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0671,
+      "bean_rust": 0.0561,
+      "healthy": 0.8768
+    }
+  },
+  {
+    "index": 91,
+    "filename": "healthy_0091.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0091.jpg",
+    "true_idx": 2,
+    "pred_idx": 1,
+    "true_label": "healthy",
+    "pred_label": "bean_rust",
+    "confidence": 0.4994,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.0376,
+      "bean_rust": 0.4994,
+      "healthy": 0.463
+    }
+  },
+  {
+    "index": 92,
+    "filename": "healthy_0092.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0092.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.8267,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0114,
+      "bean_rust": 0.1619,
+      "healthy": 0.8267
+    }
+  },
+  {
+    "index": 93,
+    "filename": "healthy_0093.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0093.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9924,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0041,
+      "bean_rust": 0.0034,
+      "healthy": 0.9924
+    }
+  },
+  {
+    "index": 94,
+    "filename": "healthy_0094.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0094.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.7766,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.1197,
+      "bean_rust": 0.1037,
+      "healthy": 0.7766
+    }
+  },
+  {
+    "index": 95,
+    "filename": "healthy_0095.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0095.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9104,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0073,
+      "bean_rust": 0.0823,
+      "healthy": 0.9104
+    }
+  },
+  {
+    "index": 96,
+    "filename": "healthy_0096.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0096.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.7414,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.009,
+      "bean_rust": 0.2496,
+      "healthy": 0.7414
+    }
+  },
+  {
+    "index": 97,
+    "filename": "healthy_0097.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0097.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9835,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0064,
+      "bean_rust": 0.0101,
+      "healthy": 0.9835
+    }
+  },
+  {
+    "index": 98,
+    "filename": "healthy_0098.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0098.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9635,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0233,
+      "bean_rust": 0.0132,
+      "healthy": 0.9635
+    }
+  },
+  {
+    "index": 99,
+    "filename": "healthy_0099.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0099.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.8992,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0437,
+      "bean_rust": 0.0571,
+      "healthy": 0.8992
+    }
+  },
+  {
+    "index": 100,
+    "filename": "healthy_0100.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0100.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9914,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0032,
+      "bean_rust": 0.0054,
+      "healthy": 0.9914
+    }
+  },
+  {
+    "index": 101,
+    "filename": "healthy_0101.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0101.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9403,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0068,
+      "bean_rust": 0.0529,
+      "healthy": 0.9403
+    }
+  },
+  {
+    "index": 102,
+    "filename": "healthy_0102.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0102.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9892,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0063,
+      "bean_rust": 0.0045,
+      "healthy": 0.9892
+    }
+  },
+  {
+    "index": 103,
+    "filename": "healthy_0103.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0103.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.6994,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0185,
+      "bean_rust": 0.2821,
+      "healthy": 0.6994
+    }
+  },
+  {
+    "index": 104,
+    "filename": "healthy_0104.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0104.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.8659,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0094,
+      "bean_rust": 0.1247,
+      "healthy": 0.8659
+    }
+  },
+  {
+    "index": 105,
+    "filename": "healthy_0105.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0105.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9911,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0009,
+      "bean_rust": 0.008,
+      "healthy": 0.9911
+    }
+  },
+  {
+    "index": 106,
+    "filename": "healthy_0106.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0106.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.5932,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0086,
+      "bean_rust": 0.3981,
+      "healthy": 0.5932
+    }
+  },
+  {
+    "index": 107,
+    "filename": "healthy_0107.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0107.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.5859,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0738,
+      "bean_rust": 0.3403,
+      "healthy": 0.5859
+    }
+  },
+  {
+    "index": 108,
+    "filename": "healthy_0108.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0108.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.989,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0041,
+      "bean_rust": 0.007,
+      "healthy": 0.989
+    }
+  },
+  {
+    "index": 109,
+    "filename": "healthy_0109.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0109.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9835,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0037,
+      "bean_rust": 0.0128,
+      "healthy": 0.9835
+    }
+  },
+  {
+    "index": 110,
+    "filename": "healthy_0110.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0110.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.7412,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.012,
+      "bean_rust": 0.2468,
+      "healthy": 0.7412
+    }
+  },
+  {
+    "index": 111,
+    "filename": "healthy_0111.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0111.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9891,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0068,
+      "bean_rust": 0.0041,
+      "healthy": 0.9891
+    }
+  },
+  {
+    "index": 112,
+    "filename": "healthy_0112.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0112.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.986,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0025,
+      "bean_rust": 0.0115,
+      "healthy": 0.986
+    }
+  },
+  {
+    "index": 113,
+    "filename": "healthy_0113.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0113.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9828,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0049,
+      "bean_rust": 0.0123,
+      "healthy": 0.9828
+    }
+  },
+  {
+    "index": 114,
+    "filename": "healthy_0114.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0114.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9311,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0083,
+      "bean_rust": 0.0607,
+      "healthy": 0.9311
+    }
+  },
+  {
+    "index": 115,
+    "filename": "healthy_0115.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0115.jpg",
+    "true_idx": 2,
+    "pred_idx": 1,
+    "true_label": "healthy",
+    "pred_label": "bean_rust",
+    "confidence": 0.7809,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.0903,
+      "bean_rust": 0.7809,
+      "healthy": 0.1289
+    }
+  },
+  {
+    "index": 116,
+    "filename": "healthy_0116.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0116.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.7544,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0029,
+      "bean_rust": 0.2427,
+      "healthy": 0.7544
+    }
+  },
+  {
+    "index": 117,
+    "filename": "healthy_0117.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0117.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9923,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0028,
+      "bean_rust": 0.0048,
+      "healthy": 0.9923
+    }
+  },
+  {
+    "index": 118,
+    "filename": "healthy_0118.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0118.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9919,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.002,
+      "bean_rust": 0.0061,
+      "healthy": 0.9919
+    }
+  },
+  {
+    "index": 119,
+    "filename": "healthy_0119.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0119.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9712,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0046,
+      "bean_rust": 0.0242,
+      "healthy": 0.9712
+    }
+  },
+  {
+    "index": 120,
+    "filename": "healthy_0120.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0120.jpg",
+    "true_idx": 2,
+    "pred_idx": 1,
+    "true_label": "healthy",
+    "pred_label": "bean_rust",
+    "confidence": 0.6806,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.0096,
+      "bean_rust": 0.6806,
+      "healthy": 0.3098
+    }
+  },
+  {
+    "index": 121,
+    "filename": "healthy_0121.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0121.jpg",
+    "true_idx": 2,
+    "pred_idx": 1,
+    "true_label": "healthy",
+    "pred_label": "bean_rust",
+    "confidence": 0.5341,
+    "correct": false,
+    "probs": {
+      "angular_leaf_spot": 0.0225,
+      "bean_rust": 0.5341,
+      "healthy": 0.4434
+    }
+  },
+  {
+    "index": 122,
+    "filename": "healthy_0122.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0122.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.7924,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0355,
+      "bean_rust": 0.1721,
+      "healthy": 0.7924
+    }
+  },
+  {
+    "index": 123,
+    "filename": "healthy_0123.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0123.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9715,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0173,
+      "bean_rust": 0.0113,
+      "healthy": 0.9715
+    }
+  },
+  {
+    "index": 124,
+    "filename": "healthy_0124.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0124.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.8171,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0632,
+      "bean_rust": 0.1198,
+      "healthy": 0.8171
+    }
+  },
+  {
+    "index": 125,
+    "filename": "healthy_0125.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0125.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.94,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.046,
+      "bean_rust": 0.0141,
+      "healthy": 0.94
+    }
+  },
+  {
+    "index": 126,
+    "filename": "healthy_0126.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0126.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9188,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.05,
+      "bean_rust": 0.0311,
+      "healthy": 0.9188
+    }
+  },
+  {
+    "index": 127,
+    "filename": "healthy_0127.jpg",
+    "path": "/content/ibean_data/test/healthy/healthy_0127.jpg",
+    "true_idx": 2,
+    "pred_idx": 2,
+    "true_label": "healthy",
+    "pred_label": "healthy",
+    "confidence": 0.9799,
+    "correct": true,
+    "probs": {
+      "angular_leaf_spot": 0.0107,
+      "bean_rust": 0.0094,
+      "healthy": 0.9799
+    }
+  }
+]

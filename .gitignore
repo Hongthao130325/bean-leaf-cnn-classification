@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local setup & credentials (not tracked)
+setup/
+
+# PyTorch checkpoints & OS metadata
+*.pt
+*.pth
+desktop.ini

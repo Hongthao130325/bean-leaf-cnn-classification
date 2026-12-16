@@ -1,0 +1,16 @@
+{
+  "model_name": "densenet121",
+  "pretrained": false,
+  "checkpoint_name": "best_model_from_scratch.pt",
+  "data_dir": "/content/ibean_data",
+  "seed": 42,
+  "input_size": 224,
+  "batch_size": 32,
+  "num_workers": 2,
+  "epochs": 60,
+  "lr_warmup_epochs": 5,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "label_smoothing": 0.05,
+  "early_stopping_patience": 12
+}

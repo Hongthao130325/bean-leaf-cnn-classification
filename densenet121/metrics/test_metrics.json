@@ -1,0 +1,99 @@
+{
+  "model_name": "densenet121",
+  "num_test_samples": 128,
+  "num_errors": 10,
+  "test_accuracy": 0.92188,
+  "macro_precision": 0.92657,
+  "macro_recall": 0.92156,
+  "macro_f1": 0.9223,
+  "weighted_f1": 0.92218,
+  "roc_auc_ovr_macro": 0.99142,
+  "per_class_roc_auc": {
+    "angular_leaf_spot": 0.99617,
+    "bean_rust": 0.97921,
+    "healthy": 0.99889
+  },
+  "classification_report": {
+    "angular_leaf_spot": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9767441860465116,
+      "f1-score": 0.9438202247191011,
+      "support": 43.0
+    },
+    "bean_rust": {
+      "precision": 0.8666666666666667,
+      "recall": 0.9069767441860465,
+      "f1-score": 0.8863636363636364,
+      "support": 43.0
+    },
+    "healthy": {
+      "precision": 1.0,
+      "recall": 0.8809523809523809,
+      "f1-score": 0.9367088607594937,
+      "support": 42.0
+    },
+    "accuracy": 0.921875,
+    "macro avg": {
+      "precision": 0.9265700483091788,
+      "recall": 0.9215577703949797,
+      "f1-score": 0.9222975739474104,
+      "support": 128.0
+    },
+    "weighted avg": {
+      "precision": 0.9259963768115942,
+      "recall": 0.921875,
+      "f1-score": 0.9221849857691911,
+      "support": 128.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      42,
+      1,
+      0
+    ],
+    [
+      4,
+      39,
+      0
+    ],
+    [
+      0,
+      5,
+      37
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.9767,
+      0.0233,
+      0.0
+    ],
+    [
+      0.093,
+      0.907,
+      0.0
+    ],
+    [
+      0.0,
+      0.119,
+      0.881
+    ]
+  ],
+  "checkpoint_size_mb": 27.13,
+  "gpu_latency_ms": 17.544,
+  "gpu_throughput_ips": 57.0,
+  "cpu_latency_ms": 139.021,
+  "cpu_throughput_ips": 7.19,
+  "gpu_name": "Tesla T4",
+  "train_summary": {
+    "training_mode": "from_scratch",
+    "total_params": 6956931,
+    "epochs_completed": 47,
+    "best_epoch": 35,
+    "best_val_macro_f1": 0.96251,
+    "best_val_loss": 0.29331,
+    "stopped_early": true,
+    "total_train_time_sec": 649.65
+  }
+}
