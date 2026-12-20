@@ -1,0 +1,11 @@
+{
+  "model": "densenet121",
+  "mode": "pretrained",
+  "stage1_time_sec": 425.16,
+  "stage2_time_sec": 340.97,
+  "total_time_sec": 766.13,
+  "best_epoch_stage1": 19,
+  "best_val_loss_stage1": 0.1575,
+  "best_epoch_stage2": 8,
+  "best_val_loss_stage2": 0.0533
+}
