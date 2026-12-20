@@ -1,0 +1,11 @@
+{
+  "model": "vgg19",
+  "mode": "noaug",
+  "stage1_time_sec": 162.79,
+  "stage2_time_sec": 104.38,
+  "total_time_sec": 267.17,
+  "best_epoch_stage1": 14,
+  "best_val_loss_stage1": 0.1638,
+  "best_epoch_stage2": 4,
+  "best_val_loss_stage2": 0.152
+}

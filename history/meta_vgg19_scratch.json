@@ -1,0 +1,8 @@
+{
+  "model": "vgg19",
+  "mode": "scratch",
+  "training_time_sec": 1027.43,
+  "epochs_ran": 35,
+  "best_epoch": 25,
+  "best_val_loss": 0.1627
+}
