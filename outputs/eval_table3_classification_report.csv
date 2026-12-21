@@ -1,0 +1,25 @@
+﻿Model,Class / Metric,Precision,Recall,F1-score,Support
+VGG19-BN,angular_leaf_spot,0.9318,0.9535,0.9425,43
+VGG19-BN,bean_rust,0.9524,0.9302,0.9412,43
+VGG19-BN,healthy,1.0,1.0,1.0,42
+VGG19-BN,accuracy,,,0.9609,128
+VGG19-BN,macro avg,0.9614,0.9612,0.9612,128
+VGG19-BN,weighted avg,0.9611,0.9609,0.9609,128
+ResNet50,angular_leaf_spot,0.9318,0.9535,0.9425,43
+ResNet50,bean_rust,0.9302,0.9302,0.9302,43
+ResNet50,healthy,1.0,0.9762,0.988,42
+ResNet50,accuracy,,,0.9531,128
+ResNet50,macro avg,0.954,0.9533,0.9536,128
+ResNet50,weighted avg,0.9537,0.9531,0.9533,128
+MobileNetV2,angular_leaf_spot,0.9348,1.0,0.9663,43
+MobileNetV2,bean_rust,0.9756,0.9302,0.9524,43
+MobileNetV2,healthy,0.9756,0.9524,0.9639,42
+MobileNetV2,accuracy,,,0.9609,128
+MobileNetV2,macro avg,0.962,0.9609,0.9608,128
+MobileNetV2,weighted avg,0.9619,0.9609,0.9608,128
+DenseNet121,angular_leaf_spot,0.8776,1.0,0.9348,43
+DenseNet121,bean_rust,1.0,0.7907,0.8831,43
+DenseNet121,healthy,0.9111,0.9762,0.9425,42
+DenseNet121,accuracy,,,0.9219,128
+DenseNet121,macro avg,0.9296,0.9223,0.9201,128
+DenseNet121,weighted avg,0.9297,0.9219,0.92,128

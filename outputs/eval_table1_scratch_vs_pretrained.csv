@@ -1,0 +1,5 @@
+﻿Model,Scratch_Acc_%,Pretrained_FT_Acc_%,Delta_Acc_%,Scratch_F1_%,Pretrained_FT_F1_%,Delta_F1_%,Params_M,Size_MB,Scratch_Train_s,Pretrained_Train_s,Delta_Train_s,Inference_ms_per_img
+VGG19-BN,89.06,96.09,7.03,88.83,96.12,7.29,20.16,168.03,1027.43,705.48,-321.95,7.7
+ResNet50,82.81,95.31,12.5,83.22,95.36,12.14,24.11,227.76,1104.17,739.87,-364.3,5.08
+MobileNetV2,88.28,96.09,7.81,88.3,96.08,7.78,2.59,26.53,844.9,521.63,-323.27,3.74
+DenseNet121,84.38,92.19,7.81,84.51,92.01,7.5,7.3,53.11,1017.33,766.13,-251.2,4.98

@@ -1,0 +1,15 @@
+﻿Model,Level,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,Params_M,Size_MB,Training_Time_s,Inference_Time_ms
+VGG19-BN,1. From Scratch (+Aug),89.06,89.48,89.11,88.83,20.17,231.02,1027.43,8.09
+VGG19-BN,2. Pretrained FE (+Aug),90.62,90.62,90.7,90.56,20.16,78.0,387.52,8.3
+VGG19-BN,3. Pretrained FT (+Aug),96.09,96.14,96.12,96.12,20.16,168.03,705.48,7.7
+VGG19-BN,4. Pretrained FT (No-Aug),95.31,95.6,95.35,95.34,20.16,168.03,267.17,8.04
+ResNet50,1. From Scratch (+Aug),82.81,87.07,82.82,83.22,24.09,275.99,1104.17,4.75
+ResNet50,2. Pretrained FE (+Aug),92.97,93.08,93.0,92.97,24.11,96.63,423.11,4.53
+ResNet50,3. Pretrained FT (+Aug),95.31,95.4,95.33,95.36,24.11,227.76,739.87,5.08
+ResNet50,4. Pretrained FT (No-Aug),95.31,95.35,95.35,95.35,24.11,227.76,173.67,4.45
+MobileNetV2,1. From Scratch (+Aug),88.28,88.78,88.35,88.3,2.59,30.01,844.9,2.9
+MobileNetV2,2. Pretrained FE (+Aug),89.84,90.85,89.92,89.53,2.59,12.95,262.7,2.92
+MobileNetV2,3. Pretrained FT (+Aug),96.09,96.2,96.09,96.08,2.59,26.53,521.63,3.74
+DenseNet121,1. From Scratch (+Aug),84.38,86.46,84.33,84.51,7.3,84.63,1017.33,4.41
+DenseNet121,2. Pretrained FE (+Aug),89.06,89.58,89.13,88.93,7.3,31.32,425.16,4.35
+DenseNet121,3. Pretrained FT (+Aug),92.19,92.96,92.23,92.01,7.3,53.11,766.13,4.98
