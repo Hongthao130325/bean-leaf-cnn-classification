@@ -19,6 +19,9 @@ import json
 import os
 from pathlib import Path
 
+# Tắt oneDNN trước khi import TensorFlow để tránh bug chậm 100s/ảnh trên CPU Windows (TF 2.22 + AVX_VNNI)
+os.environ.setdefault("TF_ENABLE_ONEDNN_OPTS", "0")
+
 import matplotlib
 import numpy as np
 import pandas as pd
@@ -143,7 +146,7 @@ def preprocess_pil_image(pil_img: Image.Image, model_key: str, mode: str) -> tup
 
 @st.cache_resource(show_spinner="Đang nạp trọng số mô hình (.keras)...")
 def load_trained_model(model_path_str: str) -> tf.keras.Model:
-    return tf.keras.models.load_model(model_path_str)
+    return tf.keras.models.load_model(model_path_str, compile=False)
 
 
 def compute_gradcam_from_logits(
