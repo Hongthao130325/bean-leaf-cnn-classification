@@ -471,11 +471,11 @@ with tab_demo:
                 q_cols = st.columns(len(quick_samples), gap="small")
                 for col, sample in zip(q_cols, quick_samples):
                     with col:
-                        st.image(str(sample["path"]), use_container_width=True)
+                        st.image(str(sample["path"]), width="stretch")
                         if st.button(
                             sample["short_vi"],
                             key=f"btn_{sample['class_name']}",
-                            use_container_width=True,
+                            width="stretch",
                         ):
                             st.session_state["quick_sample_path"] = str(sample["path"])
                             st.session_state["quick_sample_caption"] = (
@@ -527,17 +527,17 @@ with tab_demo:
                     c1, c2 = st.columns(2, gap="medium")
                     with c1:
                         st.markdown("**Ảnh gốc**")
-                        st.image(pil_image, caption=image_caption, use_container_width=True)
+                        st.image(pil_image, caption=image_caption, width="stretch")
                     with c2:
                         st.markdown("**Bản đồ nhiệt Grad-CAM**")
                         st.image(
                             gradcam_img,
                             caption="Vùng đỏ = vùng mô hình tập trung mạnh nhất",
-                            use_container_width=True,
+                            width="stretch",
                         )
                 else:
                     st.markdown("**Ảnh đầu vào**")
-                    st.image(pil_image, caption=image_caption, use_container_width=True)
+                    st.image(pil_image, caption=image_caption, width="stretch")
                     if gradcam_error:
                         st.warning(f"Không thể tạo Grad-CAM: {gradcam_error}")
 
@@ -607,7 +607,7 @@ with tab_overview:
         st.subheader("Bảng số liệu so sánh trên tập Test")
         for csv_path in csv_files:
             st.markdown(f"**`{csv_path.name}`**")
-            st.dataframe(pd.read_csv(csv_path), hide_index=True, use_container_width=True)
+            st.dataframe(pd.read_csv(csv_path), hide_index=True, width="stretch")
 
     st.subheader("Biểu đồ & Hình ảnh tổng quan của nhóm (`outputs/`)")
     gallery = [
@@ -623,6 +623,6 @@ with tab_overview:
             for col, (fpath, cap) in zip(row_cols, existing[i : i + 2]):
                 with col:
                     with st.container(border=True):
-                        st.image(str(fpath), caption=cap, use_container_width=True)
+                        st.image(str(fpath), caption=cap, width="stretch")
     else:
         st.info("Chưa có ảnh biểu đồ trong thư mục `outputs/`.")
