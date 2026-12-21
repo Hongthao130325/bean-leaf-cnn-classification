@@ -1,0 +1,11 @@
+{
+  "model": "mobilenetv2",
+  "mode": "pretrained",
+  "stage1_time_sec": 262.7,
+  "stage2_time_sec": 258.93,
+  "total_time_sec": 521.63,
+  "best_epoch_stage1": 9,
+  "best_val_loss_stage1": 0.194,
+  "best_epoch_stage2": 8,
+  "best_val_loss_stage2": 0.1078
+}

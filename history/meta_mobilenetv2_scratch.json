@@ -1,0 +1,8 @@
+{
+  "model": "mobilenetv2",
+  "mode": "scratch",
+  "training_time_sec": 844.9,
+  "epochs_ran": 45,
+  "best_epoch": 41,
+  "best_val_loss": 0.2403
+}
