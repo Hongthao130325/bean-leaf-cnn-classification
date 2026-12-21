@@ -1,8 +1,8 @@
 {
   "model": "resnet50",
   "mode": "scratch",
-  "training_time_sec": 486.87,
-  "epochs_ran": 18,
-  "best_epoch": 8,
-  "best_val_loss": 0.6734
+  "training_time_sec": 1104.17,
+  "epochs_ran": 45,
+  "best_epoch": 43,
+  "best_val_loss": 1.6361
 }
